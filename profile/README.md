@@ -10,4 +10,4 @@ Arkhestra is in development and runs on testnet only. The contracts are not audi
 
 ## Links
 
-[Website](https://arkhestra.com) · [Docs](https://arkhestra.com/docs/) · [X](https://x.com/arkhestraapp)
+[Website](https://arkhestra.com) · [Docs](https://arkhestra.com/docs/) · [X](https://x.com/arkhestraapp) · [Blog](https://arkhestra.com/blog/)
